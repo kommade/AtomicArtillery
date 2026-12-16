@@ -8,7 +8,7 @@ data:extend(
 		icon_size = 32,
 		ammo_type =
 		{
-			category = "artillery-shell",
+			categories = {"artillery-shell"},
 			target_type = "position",
 			action =
 			{
