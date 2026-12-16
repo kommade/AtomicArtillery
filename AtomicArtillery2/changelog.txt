@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.4.0
+Date: 17/12/2026
+  Changes:
+    - Changed `category` to `categories` for item to support Factorio 2.1. Contributed by LordMauldascha
+---------------------------------------------------------------------------------------------------
 Version: 0.3.0
 Date: 19/10/2025
   Changes:
